@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CampusVibe – Study Planner</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: linear-gradient(135deg, #f3f4f6, #e0e7ff);
+      color: #111;
+    }
+    header {
+      background: #4f46e5;
+      color: white;
+      padding: 1.5rem;
+      text-align: center;
+    }
+    header h1 { margin: 0; font-size: 2rem; }
+    header p { margin: 0.5rem 0 0; font-size: 1rem; }
+    main {
+      max-width: 900px;
+      margin: 2rem auto;
+      background: white;
+      padding: 2rem;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+    h2 {
+      color: #4f46e5;
+      margin-top: 0;
+    }
+    .form-section {
+      margin-bottom: 2rem;
+    }
+    label {
+      display: block;
+      margin: 0.5rem 0 0.25rem;
+      font-weight: bold;
+    }
+    input, select, textarea {
+      width: 100%;
+      padding: 0.6rem;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 1rem;
+      margin-bottom: 1rem;
+    }
+    button {
+      padding: 0.75rem 1.5rem;
+      border: none;
+      border-radius: 8px;
+      background: #4f46e5;
+      color: white;
+      font-size: 1rem;
+      cursor: pointer;
+    }
+    button:hover { background: #4338ca; }
+    .plan-box {
+      background: #f9fafb;
+      border-left: 6px solid #4f46e5;
+      padding: 1rem;
+      margin-top: 1rem;
+      border-radius: 6px;
+    }
+    footer {
+      text-align: center;
+      font-size: 0.85rem;
+      color: #555;
+      margin: 2rem 0;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>CampusVibe 🎓</h1>
+    <p>Your Study Session Planner</p>
+  </header>
+
+  <main>
+    <h2>Create Your Study Plan</h2>
+
+    <div class="form-section">
+      <label for="focus">Choose Focus</label>
+      <select id="focus">
+        <option>Reading</option>
+        <option>Coding</option>
+        <option>Revision</option>
+        <option>Practice</option>
+      </select>
+
+      <label for="mood">Your Mood</label>
+      <select id="mood">
+        <option>Calm</option>
+        <option>Focused</option>
+        <option>Energetic</option>
+        <option>Tired</option>
+      </select>
+
+      <label for="length">Session Length (minutes)</label>
+      <input type="number" id="length" placeholder="Enter duration">
+
+      <button>Create Plan</button>
+    </div>
+
+    <h2>Generated Plan</h2>
+    <div class="plan-box">
+      <p><b>Title:</b> Your plan will appear here</p>
+      <p><b>Focus:</b> —</p>
+      <p><b>Length:</b> —</p>
+    </div>
+
+    <h2>Notes</h2>
+    <textarea rows="4" placeholder="Write down your study goals..."></textarea>
+  </main>
+
+  <footer>
+    <p>Made for students ✨ CampusVibe helps you stay focused</p>
+  </footer>
+
+</body>
+</html>
